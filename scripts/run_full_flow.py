@@ -45,6 +45,8 @@ def main():
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     os.chdir(root)
     os.makedirs("sim/waves", exist_ok=True)
+    os.makedirs("sim/output", exist_ok=True)
+    os.makedirs("output", exist_ok=True)
 
     # 1. Schematic & SPICE regeneration
     sch_gen = os.path.join(root, "schematic", "scripts", "generate_schematics.py")
@@ -64,6 +66,13 @@ def main():
         tb_files = sorted(glob.glob(os.path.join("sim", "tb_*.v")))
 
     if rtl_files and tb_files:
+        import re as _re
+        for _tf in tb_files:
+            _txt = open(_tf, encoding="utf-8", errors="replace").read()
+            for _dm in _re.findall(r'\$dumpfile\s*\(\s*"([^"]+)"\s*\)', _txt):
+                _dp = os.path.dirname(_dm)
+                if _dp:
+                    os.makedirs(_dp, exist_ok=True)
         iverilog = find_tool("iverilog")
         vvp = find_tool("vvp")
         inc = []
