@@ -1,0 +1,406 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 1130" width="1320" height="1130" style="background:#090d16; font-family:'Consolas','Courier New',monospace;">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#131c2e" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arr_CLK_RST" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arr_BUS" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arr_IO_DATA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+    <marker id="arr_STATUS_IRQ" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#c084fc"/>
+    </marker>
+    <marker id="arr_NET" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="1320" height="1130" fill="url(#grid)"/>
+  <rect x="16" y="16" width="1288" height="1098" rx="10" fill="#0d1321" fill-opacity="0.92" stroke="#1e293b" stroke-width="2"/>
+  <rect x="28" y="26" width="1264" height="74" rx="6" fill="#111a2e" stroke="#25334d" stroke-width="1.5"/>
+  <text x="46" y="54" fill="#38bdf8" font-size="18" font-weight="bold">RTL SCHEMATIC: usb3_controller_top</text>
+  <text x="46" y="79" fill="#94a3b8" font-size="12">usb3-superspeed-controller | Source: rtl/usb3_controller_top.v | Instances: 6 (6 total) | Ports: 30 in / 27 out | Params: Default Params</text>
+  <rect x="220" y="114" width="880" height="916" rx="8" fill="#0b101b" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="232" y="132" fill="#64748b" font-size="11" font-weight="bold">MODULE BOUNDARY: usb3_controller_top</text>
+  <path d="M 780 444 L 802 444 L 802 680 L 826 680" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="753" y="547" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="805" y="557" fill="#93c5fd" font-size="9" text-anchor="middle">9x (lfps_detecte..</text>
+  <path d="M 780 458 L 810 458 L 810 576 L 826 576" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="753" y="502" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="805" y="512" fill="#93c5fd" font-size="9" text-anchor="middle">2x (link_rx_data..</text>
+  <path d="M 780 590 L 818 590 L 818 590 L 826 590" fill="none" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="2.4" marker-end="url(#arr_NET)"/>
+  <rect x="753" y="575" width="104" height="14" rx="3" fill="#090d16" fill-opacity="0.85"/>
+  <text x="805" y="585" fill="#93c5fd" font-size="9" text-anchor="middle">2x (descrambled_..</text>
+  <rect x="34" y="148" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="198" y="163" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">clk</text>
+  <line x1="206" y1="159" x2="220" y2="159" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="220" cy="159" r="3.2" fill="#fbbf24"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 551 138 L 551 442 L 562 442" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 551 138 L 551 560 L 562 560" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 551 138 L 551 678 L 562 678" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 816 138 L 816 442 L 827 442" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 816 138 L 816 560 L 827 560" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 159 L 234 159 L 234 138 L 816 138 L 816 678 L 827 678" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="34" y="177" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="198" y="192" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">rst_n</text>
+  <line x1="206" y1="188" x2="220" y2="188" stroke="#fbbf24" stroke-width="1.4"/>
+  <circle cx="220" cy="188" r="3.2" fill="#fbbf24"/>
+  <path d="M 220 188 L 240 188 L 240 142 L 546 142 L 546 456 L 562 456" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 188 L 240 188 L 240 142 L 546 142 L 546 574 L 562 574" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 188 L 240 188 L 240 142 L 546 142 L 546 692 L 562 692" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 188 L 240 188 L 240 142 L 811 142 L 811 456 L 827 456" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 188 L 240 188 L 240 142 L 811 142 L 811 574 L 827 574" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <path d="M 220 188 L 240 188 L 240 142 L 811 142 L 811 692 L 827 692" fill="none" stroke="#fbbf24" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="34" y="206" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="221" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">enable</text>
+  <line x1="206" y1="217" x2="220" y2="217" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="217" r="3.2" fill="#34d399"/>
+  <path d="M 220 217 L 246 217 L 246 146 L 541 146 L 541 470 L 562 470" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="235" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="250" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">force_u1_req</text>
+  <line x1="206" y1="246" x2="220" y2="246" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="246" r="3.2" fill="#34d399"/>
+  <path d="M 220 246 L 252 246 L 252 150 L 536 150 L 536 484 L 562 484" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="264" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="279" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">force_u2_req</text>
+  <line x1="206" y1="275" x2="220" y2="275" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="275" r="3.2" fill="#34d399"/>
+  <path d="M 220 275 L 258 275 L 258 138 L 551 138 L 551 442 L 562 442" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="293" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="308" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">force_u3_req</text>
+  <line x1="206" y1="304" x2="220" y2="304" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="304" r="3.2" fill="#34d399"/>
+  <path d="M 220 304 L 234 304 L 234 142 L 546 142 L 546 456 L 562 456" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="322" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="337" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">exit_lp_req</text>
+  <line x1="206" y1="333" x2="220" y2="333" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="333" r="3.2" fill="#34d399"/>
+  <path d="M 220 333 L 240 333 L 240 146 L 541 146 L 541 470 L 562 470" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="351" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="366" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">tx_tp_req</text>
+  <line x1="206" y1="362" x2="220" y2="362" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="362" r="3.2" fill="#34d399"/>
+  <path d="M 220 362 L 246 362 L 246 150 L 536 150 L 536 602 L 562 602" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="380" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="395" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">tx_tp_subtype[4]</text>
+  <line x1="206" y1="391" x2="220" y2="391" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="395" x2="216" y2="387" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="391" r="3.2" fill="#34d399"/>
+  <path d="M 220 391 L 252 391 L 252 138 L 551 138 L 551 560 L 562 560" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="409" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="424" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">tx_dev_addr[7]</text>
+  <line x1="206" y1="420" x2="220" y2="420" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="424" x2="216" y2="416" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="420" r="3.2" fill="#34d399"/>
+  <path d="M 220 420 L 258 420 L 258 142 L 546 142 L 546 574 L 562 574" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="438" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="453" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">tx_ep_num[4]</text>
+  <line x1="206" y1="449" x2="220" y2="449" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="453" x2="216" y2="445" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="449" r="3.2" fill="#34d399"/>
+  <path d="M 220 449 L 234 449 L 234 146 L 541 146 L 541 588 L 562 588" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="467" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="482" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">tx_seq_num[5]</text>
+  <line x1="206" y1="478" x2="220" y2="478" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="482" x2="216" y2="474" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="478" r="3.2" fill="#34d399"/>
+  <path d="M 220 478 L 240 478 L 240 150 L 536 150 L 536 602 L 562 602" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="496" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="511" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">dma_start</text>
+  <line x1="206" y1="507" x2="220" y2="507" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="507" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 507 L 246 507 L 246 138 L 551 138 L 551 678 L 562 678" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="525" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="540" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">dma_dir</text>
+  <line x1="206" y1="536" x2="220" y2="536" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="536" r="3.2" fill="#34d399"/>
+  <path d="M 220 536 L 252 536 L 252 142 L 546 142 L 546 692 L 562 692" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="554" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="569" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">dma_addr[32]</text>
+  <line x1="206" y1="565" x2="220" y2="565" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="569" x2="216" y2="561" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="565" r="3.2" fill="#34d399"/>
+  <path d="M 220 565 L 258 565 L 258 146 L 541 146 L 541 706 L 562 706" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="583" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="598" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">dma_len[16]</text>
+  <line x1="206" y1="594" x2="220" y2="594" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="598" x2="216" y2="590" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="594" r="3.2" fill="#34d399"/>
+  <path d="M 220 594 L 234 594 L 234 150 L 536 150 L 536 720 L 562 720" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="612" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="627" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_awready</text>
+  <line x1="206" y1="623" x2="220" y2="623" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="623" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 623 L 240 623 L 240 138 L 551 138 L 551 678 L 562 678" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="641" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="656" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_wready</text>
+  <line x1="206" y1="652" x2="220" y2="652" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="652" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 652 L 246 652 L 246 142 L 546 142 L 546 692 L 562 692" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="670" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="685" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_bresp[2]</text>
+  <line x1="206" y1="681" x2="220" y2="681" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="210" y1="685" x2="216" y2="677" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="220" cy="681" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 681 L 252 681 L 252 146 L 541 146 L 541 706 L 562 706" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="699" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="714" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_bvalid</text>
+  <line x1="206" y1="710" x2="220" y2="710" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="710" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 710 L 258 710 L 258 150 L 536 150 L 536 720 L 562 720" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="728" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="743" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_arready</text>
+  <line x1="206" y1="739" x2="220" y2="739" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="739" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 739 L 234 739 L 234 138 L 551 138 L 551 678 L 562 678" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="757" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="772" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_rdata[32]</text>
+  <line x1="206" y1="768" x2="220" y2="768" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="210" y1="772" x2="216" y2="764" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="220" cy="768" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 768 L 240 768 L 240 142 L 546 142 L 546 692 L 562 692" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="786" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="801" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_rresp[2]</text>
+  <line x1="206" y1="797" x2="220" y2="797" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="210" y1="801" x2="216" y2="793" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="220" cy="797" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 797 L 246 797 L 246 146 L 541 146 L 541 706 L 562 706" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="815" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="830" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_rlast</text>
+  <line x1="206" y1="826" x2="220" y2="826" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="826" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 826 L 252 826 L 252 150 L 536 150 L 536 720 L 562 720" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="844" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="198" y="859" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">m_axi_rvalid</text>
+  <line x1="206" y1="855" x2="220" y2="855" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="220" cy="855" r="3.2" fill="#38bdf8"/>
+  <path d="M 220 855 L 258 855 L 258 138 L 551 138 L 551 678 L 562 678" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_BUS)"/>
+  <rect x="34" y="873" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="888" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pipe_rx_data[32]</text>
+  <line x1="206" y1="884" x2="220" y2="884" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="888" x2="216" y2="880" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="884" r="3.2" fill="#34d399"/>
+  <path d="M 220 884 L 234 884 L 234 142 L 811 142 L 811 692 L 827 692" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="902" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="917" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pipe_rx_datak[4]</text>
+  <line x1="206" y1="913" x2="220" y2="913" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="210" y1="917" x2="216" y2="909" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="220" cy="913" r="3.2" fill="#34d399"/>
+  <path d="M 220 913 L 240 913 L 240 146 L 806 146 L 806 706 L 827 706" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="931" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="198" y="946" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pipe_rx_elec_idle</text>
+  <line x1="206" y1="942" x2="220" y2="942" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="220" cy="942" r="3.2" fill="#34d399"/>
+  <path d="M 220 942 L 246 942 L 246 150 L 801 150 L 801 720 L 827 720" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="34" y="960" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="198" y="975" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pipe_rx_status[3]</text>
+  <line x1="206" y1="971" x2="220" y2="971" stroke="#c084fc" stroke-width="2.2"/>
+  <line x1="210" y1="975" x2="216" y2="967" stroke="#c084fc" stroke-width="1.3"/>
+  <circle cx="220" cy="971" r="3.2" fill="#c084fc"/>
+  <path d="M 220 971 L 252 971 L 252 138 L 816 138 L 816 678 L 827 678" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="34" y="989" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="198" y="1004" fill="#e2e8f0" font-size="10.5" font-weight="bold" text-anchor="end">pipe_phy_status</text>
+  <line x1="206" y1="1000" x2="220" y2="1000" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="220" cy="1000" r="3.2" fill="#c084fc"/>
+  <path d="M 220 1000 L 258 1000 L 258 142 L 811 142 L 811 692 L 827 692" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.0" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="150" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="165" fill="#e2e8f0" font-size="10.5" font-weight="bold">ltssm_state[4]</text>
+  <line x1="1100" y1="161" x2="1114" y2="161" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="165" x2="1110" y2="157" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="161" r="3.2" fill="#34d399"/>
+  <path d="M 780 444 L 1082 444 L 1082 161 L 1096 161" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="182" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="1122" y="197" fill="#e2e8f0" font-size="10.5" font-weight="bold">link_ready</text>
+  <line x1="1100" y1="193" x2="1114" y2="193" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="1100" cy="193" r="3.2" fill="#c084fc"/>
+  <path d="M 780 576 L 1074 576 L 1074 193 L 1096 193" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="214" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="229" fill="#e2e8f0" font-size="10.5" font-weight="bold">rx_tp_ack</text>
+  <line x1="1100" y1="225" x2="1114" y2="225" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="225" r="3.2" fill="#34d399"/>
+  <path d="M 780 590 L 1066 590 L 1066 225 L 1096 225" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="246" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="261" fill="#e2e8f0" font-size="10.5" font-weight="bold">rx_tp_nrdy</text>
+  <line x1="1100" y1="257" x2="1114" y2="257" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="257" r="3.2" fill="#34d399"/>
+  <path d="M 780 604 L 1058 604 L 1058 257 L 1096 257" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="279" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="294" fill="#e2e8f0" font-size="10.5" font-weight="bold">rx_ep_num[4]</text>
+  <line x1="1100" y1="290" x2="1114" y2="290" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="294" x2="1110" y2="286" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="290" r="3.2" fill="#34d399"/>
+  <path d="M 780 562 L 1050 562 L 1050 290 L 1096 290" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="311" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="326" fill="#e2e8f0" font-size="10.5" font-weight="bold">rx_seq_num[5]</text>
+  <line x1="1100" y1="322" x2="1114" y2="322" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="326" x2="1110" y2="318" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="322" r="3.2" fill="#34d399"/>
+  <path d="M 780 576 L 1042 576 L 1042 322 L 1096 322" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="343" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="1122" y="358" fill="#e2e8f0" font-size="10.5" font-weight="bold">dma_busy</text>
+  <line x1="1100" y1="354" x2="1114" y2="354" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="1100" cy="354" r="3.2" fill="#c084fc"/>
+  <path d="M 780 708 L 1082 708 L 1082 354 L 1096 354" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="375" width="172" height="22" rx="4" fill="#4c1d95" fill-opacity="0.45" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="1122" y="390" fill="#e2e8f0" font-size="10.5" font-weight="bold">dma_done</text>
+  <line x1="1100" y1="386" x2="1114" y2="386" stroke="#c084fc" stroke-width="1.4"/>
+  <circle cx="1100" cy="386" r="3.2" fill="#c084fc"/>
+  <path d="M 780 722 L 1074 722 L 1074 386 L 1096 386" fill="none" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_STATUS_IRQ)"/>
+  <rect x="1114" y="407" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="422" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_awaddr[32]</text>
+  <line x1="1100" y1="418" x2="1114" y2="418" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="422" x2="1110" y2="414" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="418" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 680 L 1066 680 L 1066 418 L 1096 418" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="440" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="455" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_awlen[8]</text>
+  <line x1="1100" y1="451" x2="1114" y2="451" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="455" x2="1110" y2="447" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="451" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 694 L 1058 694 L 1058 451 L 1096 451" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="472" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="487" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_awsize[3]</text>
+  <line x1="1100" y1="483" x2="1114" y2="483" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="487" x2="1110" y2="479" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="483" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 708 L 1050 708 L 1050 483 L 1096 483" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="504" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="1122" y="519" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_awburst[2]</text>
+  <line x1="1100" y1="515" x2="1114" y2="515" stroke="#fbbf24" stroke-width="2.2"/>
+  <line x1="1104" y1="519" x2="1110" y2="511" stroke="#fbbf24" stroke-width="1.3"/>
+  <circle cx="1100" cy="515" r="3.2" fill="#fbbf24"/>
+  <path d="M 780 722 L 1042 722 L 1042 515 L 1096 515" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="1114" y="536" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="551" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_awvalid</text>
+  <line x1="1100" y1="547" x2="1114" y2="547" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="1100" cy="547" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 680 L 1082 680 L 1082 547 L 1096 547" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="569" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="584" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_wdata[32]</text>
+  <line x1="1100" y1="580" x2="1114" y2="580" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="584" x2="1110" y2="576" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="580" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 694 L 1074 694 L 1074 580 L 1096 580" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="601" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="616" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_wstrb[4]</text>
+  <line x1="1100" y1="612" x2="1114" y2="612" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="616" x2="1110" y2="608" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="612" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 708 L 1066 708 L 1066 612 L 1096 612" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="633" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="648" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_wlast</text>
+  <line x1="1100" y1="644" x2="1114" y2="644" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="1100" cy="644" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 722 L 1058 722 L 1058 644 L 1096 644" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="665" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="680" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_wvalid</text>
+  <line x1="1100" y1="676" x2="1114" y2="676" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="1100" cy="676" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 680 L 1050 680 L 1050 676 L 1096 676" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="697" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="712" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_bready</text>
+  <line x1="1100" y1="708" x2="1114" y2="708" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="1100" cy="708" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 694 L 1042 694 L 1042 708 L 1096 708" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="730" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="745" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_araddr[32]</text>
+  <line x1="1100" y1="741" x2="1114" y2="741" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="745" x2="1110" y2="737" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="741" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 708 L 1082 708 L 1082 741 L 1096 741" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="762" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="777" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_arlen[8]</text>
+  <line x1="1100" y1="773" x2="1114" y2="773" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="777" x2="1110" y2="769" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="773" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 722 L 1074 722 L 1074 773 L 1096 773" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="794" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="809" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_arsize[3]</text>
+  <line x1="1100" y1="805" x2="1114" y2="805" stroke="#38bdf8" stroke-width="2.2"/>
+  <line x1="1104" y1="809" x2="1110" y2="801" stroke="#38bdf8" stroke-width="1.3"/>
+  <circle cx="1100" cy="805" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 680 L 1066 680 L 1066 805 L 1096 805" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="826" width="172" height="22" rx="4" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-width="1.2"/>
+  <text x="1122" y="841" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_arburst[2]</text>
+  <line x1="1100" y1="837" x2="1114" y2="837" stroke="#fbbf24" stroke-width="2.2"/>
+  <line x1="1104" y1="841" x2="1110" y2="833" stroke="#fbbf24" stroke-width="1.3"/>
+  <circle cx="1100" cy="837" r="3.2" fill="#fbbf24"/>
+  <path d="M 780 694 L 1058 694 L 1058 837 L 1096 837" fill="none" stroke="#fbbf24" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_CLK_RST)"/>
+  <rect x="1114" y="859" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="874" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_arvalid</text>
+  <line x1="1100" y1="870" x2="1114" y2="870" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="1100" cy="870" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 708 L 1050 708 L 1050 870 L 1096 870" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="891" width="172" height="22" rx="4" fill="#0c4a6e" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="1122" y="906" fill="#e2e8f0" font-size="10.5" font-weight="bold">m_axi_rready</text>
+  <line x1="1100" y1="902" x2="1114" y2="902" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="1100" cy="902" r="3.2" fill="#38bdf8"/>
+  <path d="M 780 722 L 1042 722 L 1042 902 L 1096 902" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_BUS)"/>
+  <rect x="1114" y="923" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="938" fill="#e2e8f0" font-size="10.5" font-weight="bold">pipe_tx_data[32]</text>
+  <line x1="1100" y1="934" x2="1114" y2="934" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="938" x2="1110" y2="930" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="934" r="3.2" fill="#34d399"/>
+  <path d="M 1045 680 L 1082 680 L 1082 934 L 1096 934" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="955" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="970" fill="#e2e8f0" font-size="10.5" font-weight="bold">pipe_tx_datak[4]</text>
+  <line x1="1100" y1="966" x2="1114" y2="966" stroke="#34d399" stroke-width="2.2"/>
+  <line x1="1104" y1="970" x2="1110" y2="962" stroke="#34d399" stroke-width="1.3"/>
+  <circle cx="1100" cy="966" r="3.2" fill="#34d399"/>
+  <path d="M 1045 694 L 1074 694 L 1074 966 L 1096 966" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="1114" y="987" width="172" height="22" rx="4" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-width="1.2"/>
+  <text x="1122" y="1002" fill="#e2e8f0" font-size="10.5" font-weight="bold">pipe_tx_elec_idle</text>
+  <line x1="1100" y1="998" x2="1114" y2="998" stroke="#34d399" stroke-width="1.4"/>
+  <circle cx="1100" cy="998" r="3.2" fill="#34d399"/>
+  <path d="M 1045 708 L 1066 708 L 1066 998 L 1096 998" fill="none" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.1" marker-end="url(#arr_IO_DATA)"/>
+  <rect x="565" y="414" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="414" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="430" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_ltssm</text>
+  <text x="672" y="456" fill="#f8fafc" font-size="11.5" text-anchor="middle">usb3_ltssm</text>
+  <text x="672" y="475" fill="#94a3b8" font-size="10" text-anchor="middle">20 ports bound</text>
+  <text x="672" y="492" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, enable</text>
+  <rect x="565" y="532" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="532" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="548" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_packet_engine</text>
+  <text x="672" y="574" fill="#f8fafc" font-size="11.5" text-anchor="middle">usb3_packet_engine</text>
+  <text x="672" y="593" fill="#94a3b8" font-size="10" text-anchor="middle">27 ports bound</text>
+  <text x="672" y="610" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, link_ready</text>
+  <rect x="565" y="650" width="215" height="96" rx="7" fill="#111827" stroke="#34d399" stroke-width="1.8"/>
+  <rect x="565" y="650" width="215" height="24" rx="7" fill="#34d399" fill-opacity="0.18"/>
+  <text x="672" y="666" fill="#34d399" font-size="12" font-weight="bold" text-anchor="middle">u_dma_engine</text>
+  <text x="672" y="692" fill="#f8fafc" font-size="11.5" text-anchor="middle">usb3_dma_engine</text>
+  <text x="672" y="711" fill="#94a3b8" font-size="10" text-anchor="middle">40 ports bound</text>
+  <text x="672" y="728" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, dma_start</text>
+  <rect x="830" y="414" width="215" height="96" rx="7" fill="#161224" stroke="#c084fc" stroke-width="1.8"/>
+  <rect x="830" y="414" width="215" height="24" rx="7" fill="#c084fc" fill-opacity="0.18"/>
+  <text x="937" y="430" fill="#c084fc" font-size="12" font-weight="bold" text-anchor="middle">u_tx_scrambler</text>
+  <text x="937" y="456" fill="#f8fafc" font-size="11.5" text-anchor="middle">usb3_scrambler</text>
+  <text x="937" y="475" fill="#94a3b8" font-size="10" text-anchor="middle">7 ports bound</text>
+  <text x="937" y="492" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, bypass</text>
+  <rect x="830" y="532" width="215" height="96" rx="7" fill="#161224" stroke="#c084fc" stroke-width="1.8"/>
+  <rect x="830" y="532" width="215" height="24" rx="7" fill="#c084fc" fill-opacity="0.18"/>
+  <text x="937" y="548" fill="#c084fc" font-size="12" font-weight="bold" text-anchor="middle">u_rx_descrambler</text>
+  <text x="937" y="574" fill="#f8fafc" font-size="11.5" text-anchor="middle">usb3_scrambler</text>
+  <text x="937" y="593" fill="#94a3b8" font-size="10" text-anchor="middle">7 ports bound</text>
+  <text x="937" y="610" fill="#64748b" font-size="9.5" text-anchor="middle">clk, rst_n, bypass</text>
+  <rect x="830" y="650" width="215" height="96" rx="7" fill="#161224" stroke="#c084fc" stroke-width="1.8"/>
+  <rect x="830" y="650" width="215" height="24" rx="7" fill="#c084fc" fill-opacity="0.18"/>
+  <text x="937" y="666" fill="#c084fc" font-size="12" font-weight="bold" text-anchor="middle">u_pipe_if</text>
+  <text x="937" y="692" fill="#f8fafc" font-size="11.5" text-anchor="middle">usb3_pipe_if</text>
+  <text x="937" y="711" fill="#94a3b8" font-size="10" text-anchor="middle">24 ports bound</text>
+  <text x="937" y="728" fill="#64748b" font-size="9.5" text-anchor="middle">pipe_clk, rst_n, link_tx_d..</text>
+  <rect x="28" y="1070" width="1264" height="32" rx="5" fill="#111a2e" stroke="#1e293b"/>
+  <line x1="48" y1="1086" x2="72" y2="1086" stroke="#fbbf24" stroke-width="3"/>
+  <text x="80" y="1090" fill="#cbd5e1" font-size="11">Clock / Reset</text>
+  <line x1="268" y1="1086" x2="292" y2="1086" stroke="#38bdf8" stroke-width="3"/>
+  <text x="300" y="1090" fill="#cbd5e1" font-size="11">Host Bus (APB/AXI)</text>
+  <line x1="488" y1="1086" x2="512" y2="1086" stroke="#34d399" stroke-width="3"/>
+  <text x="520" y="1090" fill="#cbd5e1" font-size="11">Datapath / PHY I/O</text>
+  <line x1="708" y1="1086" x2="732" y2="1086" stroke="#c084fc" stroke-width="3"/>
+  <text x="740" y="1090" fill="#cbd5e1" font-size="11">Interrupt / Status</text>
+  <text x="1272" y="1090" fill="#64748b" font-size="11" text-anchor="end">SkyWater 130nm ASIC Schematic Flow</text>
+</svg>

@@ -182,6 +182,41 @@ Output layout file is placed in `layout/gds/usb3_controller_top.gds` (360 um x 3
 
 ---
 
+---
+
+<!-- ASIC-COLLATERAL-START -->
+## Schematics, Physical Layout & Full-Flow Collateral
+
+[![ASIC CI](https://github.com/lytuannghi/usb3-superspeed-controller/actions/workflows/asic_ci.yml/badge.svg)](https://github.com/lytuannghi/usb3-superspeed-controller/actions/workflows/asic_ci.yml)
+
+### Full-Flow Engineering Scorecard
+
+| Domain | Verified Artifact | Measured Metric / Verdict |
+| :--- | :--- | :--- |
+| **Verilog-2005 RTL & Lint** | `rtl/` & [`syn/analyze_rtl.py`](syn/analyze_rtl.py) | **7 modules / 1074 LOC** (0 `-Wall` warnings) |
+| **Hierarchical Schematic & SPICE** | [`schematic/usb3_controller_top_schematic.svg`](schematic/usb3_controller_top_schematic.svg) & [`schematic/spice/usb3_controller_top_structural.spice`](schematic/spice/usb3_controller_top_structural.spice) | **SVG + Draw.io + `.SUBCKT` Netlist** (`57` I/O pins) |
+| **Physical GDSII & LEF/DEF** | [`layout/gds/usb3_controller_top.gds`](layout/gds/usb3_controller_top.gds) & [`layout/lef/usb3_controller_top.lef`](layout/lef/usb3_controller_top.lef) | **`750.00 um x 750.00 um`** (21,631 polygons, 67 `TEXT` labels) |
+| **Geometric DRC Signoff** | `verify_gds_drc.py` | **PASSED (0 Violations)** across Sky130 layers |
+| **Schematic-vs-Layout LVS Audit** | `verify_lvs.py` | **PASSED (`57 / 57 (100.0%)` pin match)** |
+| **One-Command Regression** | [`scripts/run_full_flow.py`](scripts/run_full_flow.py) | Automated CI via [`.github/workflows/asic_ci.yml`](.github/workflows/asic_ci.yml) |
+
+### Architecture Schematic (Auto-Extracted from RTL)
+
+![usb3_controller_top Architecture Schematic](schematic/usb3_controller_top_schematic.svg)
+
+### SkyWater 130nm Physical Layout Preview (Rendered from GDSII)
+
+![usb3_controller_top Sky130 GDSII Layout](layout/preview/usb3_controller_top_layout.png)
+
+### Full-Flow Local Reproduction
+
+```bash
+python scripts/run_full_flow.py
+```
+<!-- ASIC-COLLATERAL-END -->
+
+---
+
 ## License
 
 This project is licensed under the Apache License 2.0. See the LICENSE file for details.

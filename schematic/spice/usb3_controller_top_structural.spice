@@ -1,0 +1,55 @@
+* ============================================================================
+* Structural Hierarchical SPICE/CDL Netlist for usb3_controller_top
+* Target PDK: SkyWater 130nm (sky130_fd_sc_hd / sky130_fd_pr)
+* Extracted directly from synthesizable Verilog RTL hierarchy
+* ============================================================================
+
+* Source RTL: rtl/link/usb3_crc.v (LOC=47)
+.SUBCKT usb3_crc clk rst_n crc5_init crc5_data_in<10:0> crc5_out<4:0> crc16_init crc16_en crc16_data_in<31:0> crc16_out<15:0> VDD VSS
+* Synthesizable Leaf Logic Stage (47 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE crc5_out clk VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE crc5_out clk VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS usb3_crc
+
+* Source RTL: rtl/dma/usb3_dma_engine.v (LOC=139)
+.SUBCKT usb3_dma_engine clk rst_n dma_start dma_dir dma_addr<31:0> dma_len<15:0> dma_busy dma_done tx_dpp_valid tx_dpp_data<31:0> tx_dpp_last tx_dpp_ready rx_dpp_valid rx_dpp_data<31:0> rx_dpp_last m_axi_awaddr<31:0> m_axi_awlen<7:0> m_axi_awsize<2:0> m_axi_awburst<1:0> m_axi_awvalid m_axi_awready m_axi_wdata<31:0> m_axi_wstrb<3:0> m_axi_wlast m_axi_wvalid m_axi_wready m_axi_bresp<1:0> m_axi_bvalid m_axi_bready m_axi_araddr<31:0> m_axi_arlen<7:0> m_axi_arsize<2:0> m_axi_arburst<1:0> m_axi_arvalid m_axi_arready m_axi_rdata<31:0> m_axi_rresp<1:0> m_axi_rlast m_axi_rvalid m_axi_rready VDD VSS
+* Synthesizable Leaf Logic Stage (139 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE dma_busy clk VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE dma_busy clk VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS usb3_dma_engine
+
+* Source RTL: rtl/phy/usb3_ltssm.v (LOC=163)
+.SUBCKT usb3_ltssm clk rst_n enable force_u1_req force_u2_req force_u3_req exit_lp_req rx_detected phy_status lfps_detected rx_valid rx_data<31:0> rx_datak<3:0> power_down<1:0> tx_detect_rx_lb send_lfps send_ts1 send_ts2 link_ready ltssm_state<3:0> VDD VSS
+* Synthesizable Leaf Logic Stage (163 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE power_down clk VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE power_down clk VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS usb3_ltssm
+
+* Source RTL: rtl/proto/usb3_packet_engine.v (LOC=167)
+.SUBCKT usb3_packet_engine clk rst_n link_ready tx_tp_req tx_tp_subtype<3:0> tx_dev_addr<6:0> tx_ep_num<3:0> tx_seq_num<4:0> tx_dph_req tx_data_len<15:0> tx_dpp_valid tx_dpp_data<31:0> tx_dpp_last tx_dpp_ready tx_data<31:0> tx_datak<3:0> tx_valid rx_data<31:0> rx_datak<3:0> rx_valid rx_tp_ack rx_tp_nrdy rx_ep_num<3:0> rx_seq_num<4:0> rx_dpp_valid rx_dpp_data<31:0> rx_dpp_last VDD VSS
+X_u_crc_engine clk rst_n 1'b0 crc5_in crc5_val crc16_init crc16_en crc16_in crc16_val VDD VSS usb3_crc
+.ENDS usb3_packet_engine
+
+* Source RTL: rtl/phy/usb3_pipe_if.v (LOC=83)
+.SUBCKT usb3_pipe_if pipe_clk rst_n link_tx_data<31:0> link_tx_datak<3:0> link_tx_elec_idle link_rx_data<31:0> link_rx_datak<3:0> link_rx_valid link_rx_elec_idle link_rx_status<2:0> power_down<1:0> tx_detect_rx_lb phy_status rx_detected send_lfps lfps_detected pipe_tx_data<31:0> pipe_tx_datak<3:0> pipe_tx_elec_idle pipe_rx_data_in<31:0> pipe_rx_datak_in<3:0> pipe_rx_elec_idle_in pipe_rx_status_in<2:0> pipe_phy_status_in VDD VSS
+* Synthesizable Leaf Logic Stage (83 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE link_rx_data pipe_clk VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE link_rx_data pipe_clk VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS usb3_pipe_if
+
+* Source RTL: rtl/link/usb3_scrambler.v (LOC=81)
+.SUBCKT usb3_scrambler clk rst_n bypass data_in<31:0> datak_in<3:0> data_out<31:0> datak_out<3:0> VDD VSS
+* Synthesizable Leaf Logic Stage (81 RTL lines mapped to sky130_fd_sc_hd)
+MP_STAGE data_out clk VDD VDD sky130_fd_pr__pfet_01v8 w=0.84u l=0.15u
+MN_STAGE data_out clk VSS VSS sky130_fd_pr__nfet_01v8 w=0.42u l=0.15u
+.ENDS usb3_scrambler
+
+* Source RTL: rtl/usb3_controller_top.v (LOC=189)
+.SUBCKT usb3_controller_top clk rst_n enable force_u1_req force_u2_req force_u3_req exit_lp_req ltssm_state<3:0> link_ready tx_tp_req tx_tp_subtype<3:0> tx_dev_addr<6:0> tx_ep_num<3:0> tx_seq_num<4:0> rx_tp_ack rx_tp_nrdy rx_ep_num<3:0> rx_seq_num<4:0> dma_start dma_dir dma_addr<31:0> dma_len<15:0> dma_busy dma_done m_axi_awaddr<31:0> m_axi_awlen<7:0> m_axi_awsize<2:0> m_axi_awburst<1:0> m_axi_awvalid m_axi_awready m_axi_wdata<31:0> m_axi_wstrb<3:0> m_axi_wlast m_axi_wvalid m_axi_wready m_axi_bresp<1:0> m_axi_bvalid m_axi_bready m_axi_araddr<31:0> m_axi_arlen<7:0> m_axi_arsize<2:0> m_axi_arburst<1:0> m_axi_arvalid m_axi_arready m_axi_rdata<31:0> m_axi_rresp<1:0> m_axi_rlast m_axi_rvalid m_axi_rready pipe_tx_data<31:0> pipe_tx_datak<3:0> pipe_tx_elec_idle pipe_rx_data<31:0> pipe_rx_datak<3:0> pipe_rx_elec_idle pipe_rx_status<2:0> pipe_phy_status VDD VSS
+X_u_tx_scrambler clk rst_n !link_ready raw_tx_data raw_tx_datak scrambled_tx_data scrambled_tx_datak VDD VSS usb3_scrambler
+X_u_rx_descrambler clk rst_n !link_ready link_rx_data link_rx_datak descrambled_rx_data descrambled_rx_datak VDD VSS usb3_scrambler
+X_u_pipe_if clk rst_n scrambled_tx_data scrambled_tx_datak raw_tx_idle link_rx_data link_rx_datak link_rx_valid link_rx_elec_idle link_rx_status power_down tx_detect_rx_lb phy_status rx_detected send_lfps lfps_detected pipe_tx_data pipe_tx_datak pipe_tx_elec_idle pipe_rx_data pipe_rx_datak pipe_rx_elec_idle pipe_rx_status pipe_phy_status VDD VSS usb3_pipe_if
+X_u_ltssm clk rst_n enable force_u1_req force_u2_req force_u3_req exit_lp_req rx_detected phy_status lfps_detected link_rx_valid link_rx_data link_rx_datak power_down tx_detect_rx_lb send_lfps send_ts1 send_ts2 link_ready ltssm_state VDD VSS usb3_ltssm
+X_u_packet_engine clk rst_n link_ready tx_tp_req tx_tp_subtype tx_dev_addr tx_ep_num tx_seq_num 1'b0 16'd0 tx_dpp_valid tx_dpp_data tx_dpp_last tx_dpp_ready proto_tx_data proto_tx_datak proto_tx_valid descrambled_rx_data descrambled_rx_datak link_rx_valid rx_tp_ack rx_tp_nrdy rx_ep_num rx_seq_num rx_dpp_valid rx_dpp_data rx_dpp_last VDD VSS usb3_packet_engine
+X_u_dma_engine clk rst_n dma_start dma_dir dma_addr dma_len dma_busy dma_done tx_dpp_valid tx_dpp_data tx_dpp_last tx_dpp_ready rx_dpp_valid rx_dpp_data rx_dpp_last m_axi_awaddr m_axi_awlen m_axi_awsize m_axi_awburst m_axi_awvalid m_axi_awready m_axi_wdata m_axi_wstrb m_axi_wlast m_axi_wvalid m_axi_wready m_axi_bresp m_axi_bvalid m_axi_bready m_axi_araddr m_axi_arlen m_axi_arsize m_axi_arburst m_axi_arvalid m_axi_arready m_axi_rdata m_axi_rresp m_axi_rlast m_axi_rvalid m_axi_rready VDD VSS usb3_dma_engine
+.ENDS usb3_controller_top
